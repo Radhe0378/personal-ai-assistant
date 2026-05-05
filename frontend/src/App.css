@@ -1,0 +1,283 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: radial-gradient(circle at top, #0b0f19, #020617);
+  color: white;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: rgba(2, 6, 23, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #1f2937;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.new-chat {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.new-chat:hover {
+  transform: scale(1.03);
+}
+
+/* HISTORY */
+.history {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.history-item {
+  padding: 10px;
+  background: #111827;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.history-item:hover {
+  background: #1f2937;
+}
+
+/* LOGOUT */
+.logout {
+  background: #ef4444;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* SETUP */
+.setup-card {
+  width: 420px;
+  margin: auto;
+  background: rgba(17, 24, 39, 0.9);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(37, 99, 235, 0.1);
+}
+
+.setup-card input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: none;
+  background: #020617;
+  color: white;
+}
+
+.setup-card button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: flex;
+  gap: 12px;
+  padding: 15px;
+}
+
+.card {
+  flex: 1;
+  background: linear-gradient(145deg, #111827, #020617);
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 0 25px rgba(37, 99, 235, 0.15);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-bottom: 6px;
+}
+
+/* CHAT */
+.chat-box {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+/* SCROLLBAR */
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+.chat-box::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 10px;
+}
+
+/* MESSAGE */
+.msg {
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  max-width: 65%;
+  line-height: 1.4;
+}
+
+.user {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  margin-left: auto;
+}
+
+.ai {
+  background: #1f2937;
+}
+
+/* INPUT */
+.input-bar {
+  padding: 15px;
+  border-top: 1px solid #1f2937;
+}
+
+.input-wrapper {
+  background: #020617;
+  border-radius: 16px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #1f2937;
+}
+
+/* TEXTAREA */
+textarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  resize: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* ACTIONS */
+.input-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.icon-btn:hover {
+  color: white;
+}
+
+.send-btn {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.send-btn:hover {
+  transform: scale(1.05);
+}
+.msg {
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  max-width: 65%;
+  line-height: 1.6;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+.msg-content {
+  white-space: pre-wrap; /* 🔥 preserves formatting */
+}
+
+.ai {
+  background: #1f2937;
+}
+
+.user {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  margin-left: auto;
+}
+.setup-card {
+  width: 420px;
+  margin: auto;
+  margin-top: 120px;
+  background: rgba(17, 24, 39, 0.9);
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(37, 99, 235, 0.1);
+}
+
+.setup-card input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: none;
+  background: #020617;
+  color: white;
+}
+
+.setup-card button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
